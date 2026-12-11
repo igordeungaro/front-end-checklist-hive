@@ -685,3 +685,12 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 - GitHub repo: [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist)
 - Issues: [open an issue](https://github.com/thedaviddias/Front-End-Checklist/issues)
 - License: [MIT](LICENSE)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/thedaviddias/Front-End-Checklist
